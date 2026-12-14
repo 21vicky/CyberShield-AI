@@ -21,6 +21,21 @@ Built using Python, Scikit-learn, Random Forest and Streamlit, the project provi
 - Interactive Streamlit dashboard.
 - Downloadable detection reports.
 
+## Application Screenshots
+
+### Dashboard
+![Dashboard](assets/dashboard.png)
+
+### Threat Detection
+![Threat Detection](assets/threat-detection.png)
+![Threat Detection](assets/threat-detection1.png)
+
+### Model Insights
+![Model Insights](assets/model-insights.png)
+
+### About
+![About](assets/about.png)
+
 ## 🧰 Technology Stack
 
 | Technology | Purpose |
